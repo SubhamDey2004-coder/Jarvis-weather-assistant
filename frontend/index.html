@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎙️ Jarvis Weather Assistant</h1>
+        <p>Say: <b>"Jarvis, weather"</b></p>
+
+        <!-- 👇 Add button here -->
+        <button onclick="enableAudio()" class="voice-btn">Enable Voice</button>
+
+
+        <!-- 👇 Loader goes here -->
+        <div id="loader" class="hidden">Loading...</div>
+
+
+        <div class="weather-box">
+            <p id="status">Waiting for command</p>
+            <h2 id="temp"></h2>
+            <p id="desc"></p>
+            <p id="location"></p>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
