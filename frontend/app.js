@@ -1,4 +1,4 @@
-const apiKey = "_________";
+const apiKey = "YOUR_API_KEY";
 
 // UI Elements
 const statusText = document.getElementById("status");
